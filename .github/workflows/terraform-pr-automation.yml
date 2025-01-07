@@ -45,5 +45,5 @@ jobs:
       with:
         LOG_LEVEL: DEBUG
         IAC_TOOL: TERRAFORM
-        EXCLUDED_DIRNAMES: '[".github", ".modules", "."]'
+        EXCLUDED_DIRNAMES: '[".github", ".modules"]'
         
