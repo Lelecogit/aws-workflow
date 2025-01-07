@@ -16,6 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     
     steps:
+    - name: Configure AWS Credentials via OIDC
+      uses: aws-actions/configure-aws-credentials@v2
+      with:
+        role-to-assume: ${{ secrets.AWS_ROLE }}
+        role-session-name: GitHub-OIDC-TERRAFORM
+        aws-region: ${{ secrets.AWS_REGION }}
+
     - name: Check event_type
       id: check_event_type
       run: echo "is_issue_comment=${{ github.event_name == 'issue_comment' }}" >> $GITHUB_ENV
