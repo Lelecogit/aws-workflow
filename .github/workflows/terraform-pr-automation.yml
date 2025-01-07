@@ -1,8 +1,6 @@
 name: Terraform automation
 on:
   pull_request:
-    branches:
-      - test
   workflow_dispatch:
   issue_comment:
     types: [created]
