@@ -3,5 +3,5 @@ output "instance_id" {
 }
 
 output "public_ip" {
-  value = aws_instance.example.public_ip
+  value = aws_instance.terraform_automation_test.public_ip
 }
